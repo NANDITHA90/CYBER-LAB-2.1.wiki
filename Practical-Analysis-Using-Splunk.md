@@ -53,11 +53,31 @@
 
 - It offers solutions for IT operations, security information and event management (**SIEM**), business analytics, and more.
 
+![image](https://github.com/NANDITHA90/CYBER-LAB-2.1/assets/85455463/d8e9e2d0-c513-4c79-8862-02050c485942)
+
+- Filtering the Searches
+  - In filters we can use terms of keywords.
+  - Not case sensitive.
+  - Booleans can be used [Parenthesis() should be used].
+
+![image](https://github.com/NANDITHA90/CYBER-LAB-2.1/assets/85455463/da133a31-c5b9-4497-b00c-5112e1045650)
+![image](https://github.com/NANDITHA90/CYBER-LAB-2.1/assets/85455463/5af00d47-5212-418f-9933-d0023d6457e4)
+
+- Event Action is also Available
+
+![image](https://github.com/NANDITHA90/CYBER-LAB-2.1/assets/85455463/32501423-897a-497c-917b-9cb28a5f39e6)
+
+- Hosts Available
+
+![image](https://github.com/NANDITHA90/CYBER-LAB-2.1/assets/85455463/ae225a26-ce8a-4f3e-83ee-46984af2fce6)
+![image](https://github.com/NANDITHA90/CYBER-LAB-2.1/assets/85455463/7293762d-1ec3-43c8-9f1e-83ccbc9b5570)
+
+
 > - About
 > 
 >   - **Centralized Platform**: Splunk serves as a centralized platform for collecting, indexing, and analyzing data from diverse sources.
 > 
->   - **User-Friendly Interface**: The platform offers an intuitive interface that allows users to navigate and interact with data easily.
+>   - **User-Friendly Interface**: The platform offers an intuitive interface that allows users to navigate and interact with data easily, can also filter for easy use and save time.
 > 
 >   - **Customizable**: Splunk is highly customizable, allowing users to configure settings, create dashboards, and define data inputs according to their requirements.
 > 
@@ -85,6 +105,10 @@
 - **Users** can define fields using regular expressions or other extraction methods. 
 
 - Fields make it **easier** to analyze and visualize specific elements within the data, allowing users to focus on relevant information during searches and reporting.
+
+![image](https://github.com/NANDITHA90/CYBER-LAB-2.1/assets/85455463/1c75a2a4-8c89-479a-8284-047848b7608c)
+![image](https://github.com/NANDITHA90/CYBER-LAB-2.1/assets/85455463/9960b72f-e44e-4bd1-8b2c-83bd267205a6)
+
 
 > - About
 >   
@@ -119,6 +143,17 @@
 
 - **Dashboards** are useful for monitoring and decision-making.
 
+![image](https://github.com/NANDITHA90/CYBER-LAB-2.1/assets/85455463/4b316b1c-4b9c-4b7a-a4ee-560c315f11fc)
+
+- Creating NEW Dashboard
+
+![image](https://github.com/NANDITHA90/CYBER-LAB-2.1/assets/85455463/0fccaf65-e946-49d7-9f9b-07263f544d10)
+
+- Customizable
+
+![image](https://github.com/NANDITHA90/CYBER-LAB-2.1/assets/85455463/a2237320-b519-4aa3-839c-835aaef5c8fe)
+
+
 > - About
 > 
 >   - **Visual Representation**: Dashboards provide a visual representation of data through charts, graphs, and tables.
@@ -151,6 +186,34 @@
 - **Scheduling reports** automate the generation and distribution of reports at specified intervals. 
 
 - **Alerts** can be configured to notify users or take automated actions when specific conditions are met, enhancing proactive monitoring and response capabilities.
+
+- Report
+
+![image](https://github.com/NANDITHA90/CYBER-LAB-2.1/assets/85455463/104084d9-af80-496d-8bef-f128c9a69ce5)
+
+- View Report (Newly Created)
+
+![image](https://github.com/NANDITHA90/CYBER-LAB-2.1/assets/85455463/f2b3f7ea-4837-4195-b900-22d9918d8128)
+
+
+- Edit Scheduling
+
+![image](https://github.com/NANDITHA90/CYBER-LAB-2.1/assets/85455463/6c2eab6c-834c-43b4-9370-2e3cc7b65823)
+
+- Triggers Every Week on Highest Priority
+
+![image](https://github.com/NANDITHA90/CYBER-LAB-2.1/assets/85455463/90046a89-2708-447e-96c7-2ae6ec4bc55f)
+
+- Alert
+
+![image](https://github.com/NANDITHA90/CYBER-LAB-2.1/assets/85455463/88faf8ae-d2e0-4ab6-a42b-20ee6390d375)
+
+![image](https://github.com/NANDITHA90/CYBER-LAB-2.1/assets/85455463/6bbf2d1f-2ce2-4f58-a963-129bb4d60571)
+
+- Searches, Reports and Alerts (will be saved here, as of now they are not saved)
+
+![image](https://github.com/NANDITHA90/CYBER-LAB-2.1/assets/85455463/7d3f6df0-7c4b-4214-8448-def1f6e0c251)
+
 
 > - About
 > 
@@ -185,6 +248,11 @@
 
 - **Visualization** plays a crucial role in **conveying** insights and making data more accessible to a wider audience.
 
+- Generating Map (using iplocation)
+
+![image](https://github.com/NANDITHA90/CYBER-LAB-2.1/assets/85455463/33d9e7f3-77ff-4151-b761-84066142c1b8)
+
+
 > - About
 > 
 >   - **Chart Types**: Splunk supports various chart types, including line charts, bar charts, pie charts, and more, for diverse visualization needs.
@@ -217,6 +285,11 @@
 - Splunk supports **multiple** data input methods, including **file monitoring**, **APIs**, and **forwarders**. 
 
 - **Users** can **configure** data inputs to ensure that the **relevant** information is collected and available for analysis within the platform.
+
+![image](https://github.com/NANDITHA90/CYBER-LAB-2.1/assets/85455463/33340907-9490-40dd-8e64-3c62782ee9d9)
+![image](https://github.com/NANDITHA90/CYBER-LAB-2.1/assets/85455463/f13396a3-0ca8-4d59-89ab-aad0fecd6030)
+![image](https://github.com/NANDITHA90/CYBER-LAB-2.1/assets/85455463/bf09cc98-e87c-433f-9bb2-67cc18d6dbe0)
+
 
 > - About
 > 
@@ -272,6 +345,7 @@
 >   - **Capacity Planning**: Organizations must consider capacity planning to determine the appropriate licensing level based on data volume and user requirements.
 > 
 >   - **License Support and Renewals**: Splunk licenses typically include support, and organizations need to renew licenses to maintain access to updates and support services.
+
 
 
 
